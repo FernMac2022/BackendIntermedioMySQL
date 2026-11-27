@@ -1,0 +1,13 @@
+SHOW DATABASES;
+USE Libros;
+SHOW TABLES;
+SHOW CREATE TABLE Autores;
+SHOW CREATE TABLE Libros;
+SELECT COUNT(*) AS total_autores FROM Autores;
+SELECT COUNT(*) AS total_libros FROM Libros;
+SELECT id_autor,COUNT(*) AS cantidad FROM Libros GROUP BY id_autor HAVING COUNT(*)>1;
+SELECT * FROM Libros;
+SELECT * FROM Libros WHERE id_libro=1;
+USE Registro;
+SHOW CREATE TABLE horas;
+SELECT * FROM horas ORDER BY id DESC;
